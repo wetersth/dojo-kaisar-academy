@@ -18,3 +18,38 @@
 .visual-tab.active{background:#bd1f2d!important;color:#fff!important;border-color:#f36b75!important;box-shadow:0 0 14px #bd1f2d55}
 .photo-tech-image img{background:#25252a}
 .photo-tech-image img:not([src]){display:none}
+
+/* Final technique cards and clear prohibited-action diagrams */
+.photo-tech-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.photo-tech-card[hidden]{display:none!important}
+.photo-tech-card{min-width:0;overflow:hidden;border:1px solid #49373b;border-radius:14px;background:#19191c}
+.photo-tech-image{height:230px;position:relative;background:#25252a;overflow:hidden}
+.photo-tech-image img{width:100%;height:100%;object-fit:cover;display:block}
+.photo-tech-copy{padding:14px}
+.photo-tech-copy h3{color:#f1c477;margin:6px 0}
+.photo-tech-copy p{font-size:13px;line-height:1.5;color:#d8d2d2}
+.photo-tech-copy .key-points{display:flex;gap:7px;align-items:center;flex-wrap:wrap;color:#e5c68e;font-size:11px}
+.photo-tech-copy .key-points b{background:#a91e2b;color:#fff;border-radius:50%;padding:3px 7px}
+.visual-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.visual-tab{border:1px solid #574047;border-radius:22px;padding:9px 14px;background:#211c20;color:#e8d9d9;cursor:pointer}
+.visual-tab.active{background:#b91f2d;color:#fff;border-color:#ff6c76}
+.visual-forbidden{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.visual-forbidden article{overflow:hidden;border:1px solid #63343a;border-radius:12px;background:#1a171a;padding-bottom:12px}
+.visual-forbidden article>b,.visual-forbidden article>small{display:block;margin:8px 12px}
+.visual-forbidden article>b{color:#ffd18a;font-size:15px}.visual-forbidden article>small{color:#ddd;font-size:12px;line-height:1.45}
+.forbidden-scene{height:180px;position:relative;overflow:hidden;background:radial-gradient(ellipse at center,#452027,#171519 72%)}
+.forbid-x{position:absolute;right:8px;top:8px;z-index:4;border-radius:50%;background:#d21e30;color:white;font-size:26px;font-weight:900;width:37px;height:37px;text-align:center;line-height:37px}
+.person{position:absolute;bottom:7px;width:78px;height:155px}
+.person i{position:absolute;top:3px;left:25px;width:28px;height:30px;border-radius:50%;background:#d6aa8d;border:2px solid #eee}
+.person b{position:absolute;top:34px;left:13px;width:52px;height:65px;background:#f1eee9;clip-path:polygon(18% 0,82% 0,100% 100%,0 100%)}
+.person em{position:absolute;top:91px;left:23px;width:18px;height:60px;background:#e8e6e3;border-radius:9px;box-shadow:23px 0 #e8e6e3}
+.person.attacker{left:12%}.person.defender{right:12%}
+.groin-scene .attacker{transform:rotate(-15deg);transform-origin:bottom center}
+.throat-scene .attacker{left:10%}.throat-scene .attacker b:after{content:'';position:absolute;right:-62px;top:13px;width:68px;height:12px;background:#eee;transform:rotate(-8deg);border-radius:8px}
+.head-scene .attacker{transform:rotate(35deg);transform-origin:bottom center;left:22%}
+.head-scene .attacker i{top:0}
+.zone-label{position:absolute;z-index:3;left:50%;top:50%;transform:translate(-50%,-50%);padding:5px 8px;border-radius:16px;background:#c51d30;color:#fff;font-size:10px;font-weight:900;white-space:nowrap;border:1px solid #ff9da5}
+.forbidden-note{color:#c9bdbd;font-size:11px;line-height:1.45;margin-top:12px}
+.hansoku-lesson{margin-top:18px}
+.hansoku-poster img{max-width:100%;height:auto}
+@media(max-width:720px){.photo-tech-grid{grid-template-columns:1fr}.photo-tech-image{height:210px}.visual-forbidden{grid-template-columns:1fr}.forbidden-scene{height:190px}}
