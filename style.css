@@ -101,3 +101,7 @@
 .flag-art{height:142px;display:grid;place-items:center;padding:5px 8px}
 .flag-art svg{width:100%;height:128px;max-width:190px}
 .flag-art>.flag-caption{position:absolute;right:8px;top:7px;left:auto;color:#cbbda9;font-size:9px;letter-spacing:1px;font-weight:700}
+
+/* Full-height, adult-proportioned flag judge drawings */
+.flag-art.judge-human-art{height:164px;padding:5px 8px;background:linear-gradient(180deg,#242326 0%,#17171b 100%)}
+.flag-art.judge-human-art svg{display:block;width:100%;height:154px;max-width:210px}
