@@ -91,3 +91,13 @@
 .judge-glossary{display:grid;grid-template-columns:1fr 1fr;gap:7px}.judge-glossary>div{padding:9px 11px;border:1px solid #48434a;border-radius:8px;background:#19191e}.judge-glossary b,.judge-glossary span{display:block}.judge-glossary b{color:#f1c779;font-size:11px}.judge-glossary span{color:#cbc7cc;font-size:11px;margin-top:3px}
 @media(max-width:760px){.flag-signal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.referee-signal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.judge-score-grid,.judge-rule-list,.judge-decision-grid{grid-template-columns:1fr}.penalty-levels{flex-wrap:wrap}.penalty-levels>span{min-width:38%}.penalty-levels i{display:none}}
 @media(max-width:480px){.judge-section{padding:13px}.flag-art{height:112px}.ref-art{height:112px}.referee-signal-grid{grid-template-columns:1fr 1fr}.judge-glossary{grid-template-columns:1fr}.judge-score-card{grid-template-columns:48px 1fr;padding:11px}.score-mark{width:43px;height:43px;font-size:24px}}
+
+/* Clear human-readable diagrams for side-judge flag signals */
+.flag-legend{display:flex;flex-wrap:wrap;gap:9px 18px;align-items:center;margin:12px 0 4px;padding:11px 13px;border:1px solid #5b4b3d;border-radius:10px;background:#211d1c;color:#e7ded3;font-size:12px}
+.flag-legend>span{display:inline-flex;align-items:center;gap:7px}
+.legend-flag{display:inline-block;width:19px;height:13px;border:1px solid #aaa;border-radius:2px}
+.legend-flag.red{background:#d71935;border-color:#f07b87}
+.legend-flag.white{background:#f5f3ec;border-color:#b8b2a8}
+.flag-art{height:142px;display:grid;place-items:center;padding:5px 8px}
+.flag-art svg{width:100%;height:128px;max-width:190px}
+.flag-art>.flag-caption{position:absolute;right:8px;top:7px;left:auto;color:#cbbda9;font-size:9px;letter-spacing:1px;font-weight:700}
